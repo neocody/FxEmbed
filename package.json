@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@hono/sentry": "^1.2.2",
-    "hono": "^4.13.18",
+    "hono": "^4.13.28",
     "i18next": "^26.3.4",
     "i18next-icu": "^2.4.2"
   }
